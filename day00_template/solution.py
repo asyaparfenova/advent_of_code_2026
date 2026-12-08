@@ -1,5 +1,5 @@
-""" --- Day 1: ??? ---
-https://adventofcode.com/2026/day/1"""
+""" --- Day N: ??? ---
+https://adventofcode.com/2026/day/N"""
 
 import sys
 
