@@ -2,6 +2,7 @@
 https://adventofcode.com/2026/day/N"""
 
 import sys
+from pathlib import Path
 
 
 def get_data(filename):
@@ -14,7 +15,7 @@ def get_data(filename):
     Returns:
     str: The entire content of the file as a string.
     """
-    with open(filename, "r") as file:
+    with open(Path(__file__).parent / filename, "r") as file:
         return file.read()
 
 
