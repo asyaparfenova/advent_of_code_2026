@@ -1,0 +1,7 @@
+# Advent of Code puzzle inputs are personal and should not be published
+input.txt
+
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
